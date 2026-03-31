@@ -1,0 +1,105 @@
+    body {
+      background: #f4f6f9;
+      color: #333;
+      transition: 0.3s;
+    }
+
+    /* 🌙 MODO OSCURO */
+    .dark-mode {
+      background: #121212;
+      color: white;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      border-radius: 0 0 15px 15px;
+    }
+
+    /* CONTENEDOR */
+    .container-app {
+      max-width: 400px;
+      margin: auto;
+      padding: 15px;
+    }
+
+    /* INPUTS */
+    input {
+      border-radius: 10px !important;
+      padding: 10px;
+    }
+
+    /* BOTÓN AGREGAR */
+    #addg {
+      background: #6c63ff;
+      border: none;
+      border-radius: 12px;
+      padding: 10px;
+      transition: 0.3s;
+    }
+
+    #addg:hover {
+      transform: scale(1.05);
+      background: #574fd6;
+    }
+
+    /* CONTENEDOR DE GASTOS */
+    #mostrarG {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    /* TARJETAS */
+    .gasto-card {
+      background: white;
+      border-radius: 15px;
+      padding: 15px;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+      animation: fadeIn 0.3s ease;
+    }
+
+    .dark-mode .gasto-card {
+      background: #1e1e1e;
+      color: white;
+    }
+
+    /* BOTONES */
+    .card-buttons {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 10px;
+    }
+
+    .btn-edit {
+      background: #00c853;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 8px;
+      color: white;
+    }
+
+    .btn-delete {
+      background: #ff3d00;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 8px;
+      color: white;
+    }
+
+    /* MODAL */
+    .modal-content {
+      border-radius: 15px;
+    }
+
+    /* ANIMACIÓN */
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
